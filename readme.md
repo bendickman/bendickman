@@ -1,70 +1,66 @@
-Hi 👋 I'm Benjamin Dickman
-====================
+## Hi 👋 I'm Benjamin Dickman
 
-A Senior Software Engineer
--------------------------
-
-<p align="left"> <a href="https://www.github.com/bendickman" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /></a> <a href="https://www.linkedin.com/in/benjamindickman" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /></a> <a href="https://www.stackoverflow.com/users/5296627/ben-d" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" /></a></p>
-
-## 👨‍💻 About Me
-
-I am a highly motivated Senior Software Engineer with over 10 years' of experience, currently working in the Estate Agency sector.
-
-I am experienced in developing innovative, elegant and scalable web applications.
-
-* 🌍  I'm a Senior Software Engineer
-* 🖥️  Have a look at my [Personal Site](http://benjamindickman.com)
-* ✉️  You can contact me at [ben.dickman@gmail.com](mailto:ben.dickman@gmail.com)
-* 🧠  I'm a certified Umbraco Master
-
-## 🛠 Skills summary
-
-Server-side Technologies - C#, .NET Framework, .NET 6+, ASP.NET MVC & Webforms, Web API, REST, Umbraco CMS, Entity Framework Core & Dapper
-
-Client-side Technologies - HTML5, CSS3, Angular, React, JavaScript, jQuery, Bootstrap
-
-Source Control - GIT, TFS
-
-Testing - Unit & Integration Testing with XUnit & Moq, Automated Testing with SpecFlow & Selenium
-
-Tooling & Workflow - Agile Methodology (Scrum & Kanban), Bahaviour-driven Development (BDD), Continuous Integration & Continuous Delivery (CI/CD) with Azure DevOps & Octopus Deploy
-
-Cloud Technologies - Azure App Services, Congitive Search, Service Bus, Blob Storage, Key Vault, SQL Database
-
-## 🎨 Self Development
-
-As a Senior Software Engineer, it is vital to keep up-to-date with the latest technology trends and frameworks.
-
-As someone who enjoys learning new topics, I will often be found reading blog posts, watching video courses or writing code to enhance my skill set.
-
-Some of the areas and technologies I am currently learning:
-
-- Docker
-- Test-driven Development (TDD)
-- Blazor WebAssembly & Server-side
-
-<br>
+**Senior Software Engineer** with 13+ years building .NET and Azure systems that businesses run on.
 
 <p align="left">
-<a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a>
-<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
-<a href="https://jquery.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/jquery-colored.svg" width="36" height="36" alt="JQuery" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
-
+  <a href="https://benjamindickman.com" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Website-benjamindickman.com-0A66C2?style=flat" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/benjamindickman" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-benjamindickman-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" /></a>
+  <a href="https://www.stackoverflow.com/users/5296627/ben-d" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Stack%20Overflow-ben--d-F58025?style=flat&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
 </p>
 
-## 🔥 Stats
-<div width="100%">
-<a href="https://github.com/bendickman">
-  <img height="180em" width="45%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=bendickman&show_icons=true&theme=noctis_minimus&count_private=true" alt="Ben Dickman's GitHub Stats" />
-  <img height="180em" width="45%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bendickman&theme=noctis_minimus&layout=compact" 
-    alt="Ben Dickman's GitHub Top Languages" />
-</a>
-  </div>
+## 👨‍💻 About me
+
+I'm a senior software engineer at Connells Group, one of the UK's largest estate agency and property services groups, where I've worked since 2016. I build the back-end systems the group depends on every day:
+
+- **Lead ingestion platform:** an event-driven Azure platform that takes in leads worth millions of pounds a month from dozens of providers, then validates, enriches, de-duplicates and routes them, recovering from failures on its own (webhooks, Service Bus, Logic Apps, Key Vault, Blob Storage).
+- **Multi-tenant Umbraco platform:** a single platform serving 20+ brand websites on Azure, split into a backoffice instance and an independently scalable content delivery instance, which cut average page response times by 60%.
+- **Contact centre software:** used by agents to process leads, built with React, a .NET API, SignalR real-time updates and Azure SQL.
+
+I specialise in .NET, API design and Azure, and work across the stack with React and TypeScript when a project needs it. I have a First Class (Hons) degree in Computer Science and I'm a Certified Umbraco Master.
+
+Outside work I build and run my own products, and I write practical articles on .NET, databases, distributed systems and system design at **[benjamindickman.com](https://benjamindickman.com/blog)**.
+
+## 🧩 Showcase code
+
+Smaller public projects where I explore an architecture or pattern on its own:
+
+| Repository | What it shows | Stack |
+|---|---|---|
+| [aspnet-core-multi-tenant](https://github.com/bendickman/aspnet-core-multi-tenant) | Multi-tenant Web API: tenant resolution per request, a shared or dedicated database per tenant, per-tenant JWT signing keys, API versioning and health checks | .NET 10, EF Core, SQL Server, JWT |
+| [the-worry-list](https://github.com/bendickman/the-worry-list) | Full-stack app with clean architecture, MediatR handlers, resource-based authorization and a React front end, containerised with Docker | .NET 10, React, TypeScript, PostgreSQL |
+| [microservices-ocelot](https://github.com/bendickman/microservices-ocelot) | Microservices behind an Ocelot API gateway handling routing, JWT authentication, rate limiting and combined Swagger docs | .NET 10, Ocelot, JWT |
+
+## 🚀 Products I've built and run
+
+Sites I own end to end, from the idea and design to the code, hosting and search performance. Most share one architecture: a .NET 10 host serving a React and TypeScript front end prerendered at build time, with no runtime database.
+
+- [Carp Answers](https://carpanswers.com/uk): UK carp fishing guides, a weather-led bite forecast and a venue directory
+- [Guitar Lefty](https://guitarlefty.com): lessons, mirrored chord and scale diagrams and practice tools for left-handed guitarists
+- [SetupSelect](https://setupselect.com/): planners, calculators and buying guides
+- [CaffCalc](https://caffcalc.app/): caffeine calculator and daily tracker
+- [HydrateWise](https://hydratewise.app/): hydration, sweat rate and race-planning calculators
+- [benjamindickman.com](https://benjamindickman.com): my site and blog, rebuilt from Umbraco to .NET 10 and React
+
+## 🛠 Skills
+
+- **Back end:** C#, .NET (Framework through .NET 10), ASP.NET Core, Web API, REST, SignalR, Entity Framework Core, Dapper, SQL Server
+- **Front end:** React, TypeScript, JavaScript, HTML, CSS
+- **Azure and DevOps:** App Services, Function Apps, Logic Apps, Service Bus, Blob Storage, Key Vault, Cognitive Search, Azure SQL, Azure DevOps, GitHub Actions, Octopus Deploy, Docker
+- **Testing and quality:** unit and integration testing, TDD, BDD, performance profiling, logging and monitoring
+- **AI-assisted development:** Claude, used across the software development lifecycle, from planning and design through coding, refactoring, testing and documentation
+- **CMS and ways of working:** Umbraco CMS (Certified Umbraco Master), Agile, Scrum, Kanban, Git
+
+<p align="left">
+<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" width="36" height="36" alt="C#" /></a>
+<a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" width="36" height="36" alt=".NET" /></a>
+<a href="https://azure.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" width="36" height="36" alt="Azure" /></a>
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
+<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
+<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
+<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
+</p>
+
+## 📫 Get in touch
+
+The best way to reach me is through [my website](https://benjamindickman.com/contact) or [LinkedIn](https://www.linkedin.com/in/benjamindickman).
